@@ -1,7 +1,7 @@
 const express = require('express');
 const router = express.Router();
 const authMiddleware = require('../../middleware/auth.middleware');
-const clienteController = require('../../controllers/cliente.controller');
+const clienteController = require('../../controllers/v1/cliente.controller');
 
 const { createClienteSchema, updateClienteSchema } = require('../../models/cliente.models');
 const validateDto = require('../../middleware/validate.middleware');

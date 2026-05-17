@@ -1,7 +1,7 @@
 const express = require('express');
 const router = express.Router();
 const authMiddleware = require('../../middleware/auth.middleware');
-const productoController = require('../../controllers/producto.controller');
+const productoController = require('../../controllers/v1/producto.controller');
 
 const { createProductoSchema, updateProductoSchema } = require('../../models/producto.models');
 const validateDto = require('../../middleware/validate.middleware');

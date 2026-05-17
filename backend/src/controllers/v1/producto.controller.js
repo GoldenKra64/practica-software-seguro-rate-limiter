@@ -1,5 +1,5 @@
-const prisma = require('../utils/prisma');
-const { ApiResponse } = require('../utils/api.response');
+const prisma = require('../../utils/prisma');
+const { ApiResponse } = require('../../utils/api.response');
 
 module.exports = {
     getAll: async (req, res) => {

@@ -1,8 +1,8 @@
 const bcrypt = require('bcrypt');
 const jwt = require('jsonwebtoken');
-const prisma = require('../utils/prisma');
-const { registerSchema, loginSchema } = require('../models/auth.models');
-const { ApiResponse } = require('../utils/api.response');
+const prisma = require('../../utils/prisma');
+const { registerSchema, loginSchema } = require('../../models/auth.models');
+const { ApiResponse } = require('../../utils/api.response');
 
 const JWT_SECRET = process.env.JWT_SECRET || 'supersecretkey';
 
